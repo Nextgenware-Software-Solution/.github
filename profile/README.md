@@ -1,4 +1,4 @@
-# Nextgenware Software Solution [![committers.top badge](https://org-badge.committers.top/sri_lanka_private/ORGNAME.svg)](https://org-badge.committers.top/sri_lanka_private/Nextgenware-Software-Solution)
+# Nextgenware Software Solution
 
 ### Engineering software that moves businesses forward.
 
