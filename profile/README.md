@@ -1,4 +1,4 @@
-# Nextgenware Software Solution
+# Nextgenware – Software Development & Digital Solutions
 
 ### Engineering software that moves businesses forward.
 
