@@ -2,9 +2,7 @@
 
 ### Engineering software that moves businesses forward.
 
-**Nextgenware Software Solution** is a software development company focused on building **reliable, scalable, and business-driven digital solutions**.
-
-From business management systems and e-commerce platforms to custom applications and developer tools, we turn complex requirements into software that is **simple to use, secure, maintainable, and built for growth.**
+**Nextgenware** is a Sri Lankan software development company specializing in custom software solutions, web application development, Laravel ERP systems, POS systems, ecommerce platforms, and digital solutions.
 
 ---
 
